@@ -5,8 +5,8 @@ Eine YAML-Datei beschreibt Lied, Szenen und Figuren. Die Pipeline erzeugt daraus
 ## Installation
 
 ```
-python3 -m venv .venv
-.venv/bin/python -m pip install numpy pillow pyyaml
+test -d .venv || python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
 ```
 
 ffmpeg muss im PATH sein (`brew install ffmpeg`). Optional für automatisches Timing aus einer Gesangsaufnahme: `pip install mlx-whisper` (Apple Silicon) oder `faster-whisper`.
