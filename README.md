@@ -74,6 +74,16 @@ abschnitte:
 ## Eigene Gesangsaufnahme
 
 1. Audiodatei aufnehmen (WAV oder M4A) und in der YAML setzen: `audio: gesang.wav`.
+
+   **Praxistipps für die Aufnahme:**
+   - **Format:** WAV, 44.1 kHz, mono reicht; vermeidet die ffprobe-Abhängigkeit, die `timing.audio_duration` nur für Nicht-WAV-Dateien braucht.
+   - **Ein durchgehender Take** für das ganze Lied (Intro bis Outro), keine einzelnen Clips pro Abschnitt – die Zeitachse wird aus einer Aufnahme berechnet.
+   - **Ruhige Umgebung, kurzer Abstand zum Mikro**, leichtes Headroom vor dem Clipping; Hintergrundrauschen und Hall verschlechtern sowohl den O-Ton als auch die Whisper-Worterkennung.
+   - **Klar artikulieren, Zeilen durch kurze Pausen trennen.** Stark verschliffene Übergänge erschweren Whisper die Wort-für-Wort-Zuordnung (`timing.whisper` matcht einzelne Wörter per Fuzzy-Matching).
+   - **Kurze Stille vor dem ersten und nach dem letzten Wort** lassen, damit nichts abgeschnitten wird.
+   - **Tempo nahe am `musik.bpm`-Wert der YAML singen** (oder `bpm` danach anpassen) – die Choreografie (Hüpfen, Takt) richtet sich nach diesem Wert, nicht nach der tatsächlichen Gesangsgeschwindigkeit.
+   - Bei Kindergesang: lieber mehrere kurze, saubere Takes als ein langer mit viel Nebengeräusch – im Zweifel auf die manuelle Audacity-Methode ausweichen (siehe unten), die robuster gegen schwer transkribierbare Kinderstimmen ist.
+
 2. Timing wählen:
    - **Automatisch mit Whisper:** `timing: auto`. Die Wörter werden mit Zeitstempeln transkribiert und dem Liedtext zugeordnet.
    - **Manuell mit Audacity:** Pro Liedzeile eine Bereichsmarke setzen, dann *Datei → Exportieren → Textmarken exportieren* wählen und in der YAML `timing: labels:gesang.txt` eintragen. Die Silben werden innerhalb jeder Zeile rhythmisch verteilt.
