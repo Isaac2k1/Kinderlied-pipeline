@@ -1,0 +1,64 @@
+titel: Das Zahnputzlied
+untertitel: Yannik und Damian lernen richtig putzen
+lehrplan: "NMG.1.3 – Körper und Gesundheit (Zyklus 1)"
+beschreibung: |
+  Ein lustiges Zahnputzlied! Yannik putzt nur quer, Damian nur unten –
+  am Ende putzen beide richtig: rauf und runter, alle Zähne, zwei Minuten lang.
+musik: {bpm: 116, tonart: G, seed: 7}
+szene: tag
+intro_takte: 2
+zwischenspiel_takte: 1
+outro_takte: 2
+
+figuren:
+  - {name: Yannik, farbe: "#80E6C4", accessoire: keine, groesse: 1.0}
+  - {name: Damian, farbe: "#FF96BE", accessoire: ohren, groesse: 1.0}
+
+abschnitte:
+  - typ: strophe
+    szene: tag
+    zeilen:
+      - "Yan-nik schrubbt ganz wild im Bad,"
+      - "nur quer durch's Maul, das macht ihn matt,"
+      - "doch rauf und run-ter, Yan-nik, hey,"
+      - "das übt er jetzt, oh yeah, oh yeah!"
+
+  - typ: refrain
+    szene: tag
+    zeilen:
+      - "Rauf und run-ter, Zahn für Zahn,"
+      - "so wird der Mund ganz blitz-blank dann,"
+      - "zwei Mi-nu-ten, kei-ne Hast,"
+      - "dann glänzt dein Lä-cheln, wie du's magst!"
+
+  - typ: strophe
+    szene: tag
+    zeilen:
+      - "Da-mi-an putzt nur ganz un-ten,"
+      - "die o-be-ren Zäh-ne lässt er aus,"
+      - "doch al-le Zäh-ne wol-len mit,"
+      - "komm, Da-mi-an, mach al-le fit!"
+
+  - typ: refrain
+    szene: tag
+    zeilen:
+      - "Rauf und run-ter, Zahn für Zahn,"
+      - "so wird der Mund ganz blitz-blank dann,"
+      - "zwei Mi-nu-ten, kei-ne Hast,"
+      - "dann glänzt dein Lä-cheln, wie du's magst!"
+
+  - typ: bridge
+    szene: tag
+    zeilen:
+      - "Jetzt put-zen bei-de rich-tig schön,"
+      - "rauf und run-ter, ganz zu sehn,"
+      - "Yan-nik strahlt und Da-mi-an auch,"
+      - "so geht das Zäh-ne-put-zen, klar!"
+
+  - typ: refrain
+    szene: tag
+    zeilen:
+      - "Rauf und run-ter, Zahn für Zahn,"
+      - "so wird der Mund ganz blitz-blank dann,"
+      - "zwei Mi-nu-ten, kei-ne Hast,"
+      - "dann glänzt dein Lä-cheln, wie du's magst!"
